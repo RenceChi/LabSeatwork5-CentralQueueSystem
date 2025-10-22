@@ -7,4 +7,4 @@ Each help desk station has an option to reset the queuing number based on an inp
 This approach aims to maintain an organized queuing process for individuals visiting the office and provides the flexibility to handle queue adjustments as needed.
 
 <h1>UML DIAGRAM</h1>
-<img width="1249" height="1590" alt="Blank diagram (2)" src="https://github.com/user-attachments/assets/2643eb48-bf3c-4913-852a-77317aee0f09" />
+<img width="1191" height="1628" alt="Blank diagram (3)" src="https://github.com/user-attachments/assets/11692e1f-d760-4ac0-b9fe-3e56986b5bc3" />
